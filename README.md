@@ -1,18 +1,5 @@
-# PRODIGY_ML_05
 
 # Food Recognition and Calorie Estimation using Deep Learning
-
-## Internship Details
-
-* Company: Prodigy InfoTech
-* Track Code: ML
-* Task Number: 05
-* Intern Name: Harshal Laxman Yaravalkar
-* Domain: Machine Learning
-* Duration: 1 Month
-* Mentor: Prodigy InfoTech Team
-
----
 
 ## LinkedIn Post
 
@@ -225,7 +212,7 @@ The project successfully demonstrated the use of computer vision techniques for 
 1. Clone the repository
 
 ```bash
-git clone https://github.com/harshalyaravalkar/PRODIGY_ML_05.git
+git clone https://github.com/harshalyaravalkar/Food_Reco_Calorie_estimation_DL.git
 ```
 
 3. Open Jupyter Notebook
@@ -250,4 +237,4 @@ jupyter
 
 ---
 
-#MachineLearning #DeepLearning #ComputerVision #FoodRecognition #ImageClassification #TensorFlow #Keras #Python #DataScience #ArtificialIntelligence #ProdigyInfoTech #Internship
+#MachineLearning #DeepLearning #ComputerVision #FoodRecognition #ImageClassification #TensorFlow #Keras #Python #DataScience #ArtificialIntelligence 
